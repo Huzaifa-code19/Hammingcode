@@ -12,7 +12,7 @@ public class Hamm {
             int parityPos = (int) Math.pow(2, i); // 1, 2, 4, 8, 16
             int sum = 0;
 
-            // Go through the message in blocks of size 2 * parityPos
+          
             for (int j = parityPos; j < msg.length; j += 2 * parityPos) {
              
                 for (int k = 0; k < parityPos && (j + k) <msg.length; k++) {
